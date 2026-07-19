@@ -1,0 +1,25 @@
+/* Glass panels */
+.juggl-panel,
+.juggl-sidebar {
+    background: rgba(10,12,20,.65);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(120,160,255,.15);
+    border-radius: 14px;
+}
+
+/* Buttons */
+.juggl-panel button {
+    background: #1c2340;
+    color: #b8d5ff;
+    border-radius: 8px;
+    border: none;
+}
+
+.juggl-panel button:hover {
+    background: #3d58ff;
+}
+
+/* Text */
+.juggl-panel {
+    color: #d9e8ff;
+}
